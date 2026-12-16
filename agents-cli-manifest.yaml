@@ -1,0 +1,20 @@
+name: expense-agent
+acli_version: 1.18.0
+agent_directory: app
+region: us-central1
+base_template: adk_python
+generated_at: '2026-12-16T05:34:22.366172+00:00'
+language: python
+framework: google-adk
+create_params:
+  root_agent_name: expense_agent
+  app_name: app
+  deployment_target: agent_runtime
+  cicd_runner: google_cloud_build
+  is_a2a: true
+  agent_gateway: false
+  agent_guidance_filename: GEMINI.md
+  agent_runtime:
+    identity_default: agent_identity
+  cloud_run:
+    identity_default: agent_identity

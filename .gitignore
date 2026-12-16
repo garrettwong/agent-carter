@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+*.tfstate
+*.tfstate.*
+.terraform/
+deployment_metadata.json
+artifacts/
+.adk/

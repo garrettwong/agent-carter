@@ -1,0 +1,71 @@
+=== Starting server at 2026-12-16T05:51:44.588113+00:00 ===
+Command: uv run uvicorn app.fast_api_app:app --host 127.0.0.1 --port 18081
+CWD: /usr/local/google/home/garrettwong/Git/codelabs/enterprise-cloud-scale-deploying-the-expense-agent-to-agent-runtime-on-google-cloud/expense-agent
+=== Started server process 3775258 ===
+INFO:     Started server process [3775334]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:45402 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:45410 - "GET /dev-ui/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45418 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45432 - "POST /run_sse HTTP/1.1" 200 OK
+{"severity": "INFO", "event_type": "expense_decision", "expense_id": "EXP-SMOKE-1", "submitter": "emp-01", "amount": 45.0, "category": "meals", "decision": "approved", "approval_mode": "auto_approve", "reviewer_note": "Automatically approved under $100.00 standard threshold.", "message": "Expense EXP-SMOKE-1 ($45.00) approved via auto_approve"}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3775334]
+=== Starting server at 2026-12-16T05:51:56.397033+00:00 ===
+Command: uv run uvicorn app.fast_api_app:app --host 127.0.0.1 --port 18082
+CWD: /usr/local/google/home/garrettwong/Git/codelabs/enterprise-cloud-scale-deploying-the-expense-agent-to-agent-runtime-on-google-cloud/expense-agent
+=== Started server process 3775943 ===
+INFO:     Started server process [3775948]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18082 (Press CTRL+C to quit)
+INFO:     127.0.0.1:34210 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:34224 - "GET /dev-ui/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34234 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34244 - "POST /run_sse HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3775948]
+=== Starting server at 2026-12-16T05:52:06.631747+00:00 ===
+Command: uv run uvicorn app.fast_api_app:app --host 127.0.0.1 --port 18083
+CWD: /usr/local/google/home/garrettwong/Git/codelabs/enterprise-cloud-scale-deploying-the-expense-agent-to-agent-runtime-on-google-cloud/expense-agent
+=== Started server process 3776604 ===
+INFO:     Started server process [3776607]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18083 (Press CTRL+C to quit)
+INFO:     127.0.0.1:35440 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:35456 - "GET /dev-ui/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35468 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35472 - "POST /run_sse HTTP/1.1" 200 OK
+/usr/local/google/home/garrettwong/Git/codelabs/enterprise-cloud-scale-deploying-the-expense-agent-to-agent-runtime-on-google-cloud/expense-agent/.venv/lib/python3.12/site-packages/google/auth/_default.py:113: UserWarning: Your application has authenticated using end user credentials from Google Cloud SDK without a quota project. You might receive a "quota exceeded" or "API not enabled" error. See the following page for troubleshooting: https://cloud.google.com/docs/authentication/adc-troubleshooting/user-creds. 
+  warnings.warn(_CLOUD_SDK_CREDENTIALS_WARNING)
+Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+{"severity": "WARNING", "alert_type": "expense_review", "expense_id": "EXP-SMOKE-250", "submitter": "emp-02", "amount": 250.0, "category": "travel", "risk_summary": "Low-risk travel expense ($250.00) for a train ticket to a client site; round dollar amount noted for standard manager review.", "message": "Expense review alert [EXP-SMOKE-250]: $250.00 (travel) from emp-02 \u2014 Low-risk travel expense ($250.00) for a train ticket to a client site; round dollar amount noted for standard manager review."}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3776607]
+=== Starting server at 2026-12-16T05:53:24.071714+00:00 ===
+Command: uv run uvicorn app.fast_api_app:app --host 127.0.0.1 --port 18081
+CWD: /usr/local/google/home/garrettwong/Git/codelabs/enterprise-cloud-scale-deploying-the-expense-agent-to-agent-runtime-on-google-cloud/expense-agent
+=== Started server process 3780646 ===
+INFO:     Started server process [3780649]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:42818 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:42830 - "GET /dev-ui/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42846 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42850 - "POST /run_sse HTTP/1.1" 200 OK
+{"severity": "INFO", "event_type": "expense_decision", "expense_id": "EXP-C94F9852-1", "submitter": "employee", "amount": 28.0, "category": "meals", "decision": "approved", "approval_mode": "auto_approve", "reviewer_note": "Automatically approved under $100.00 standard threshold.", "message": "Expense EXP-C94F9852-1 ($28.00) approved via auto_approve"}
+{"severity": "INFO", "event_type": "expense_decision", "expense_id": "EXP-C94F9852-2", "submitter": "employee", "amount": 54.0, "category": "meals", "decision": "approved", "approval_mode": "auto_approve", "reviewer_note": "Automatically approved under $100.00 standard threshold.", "message": "Expense EXP-C94F9852-2 ($54.00) approved via auto_approve"}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3780649]

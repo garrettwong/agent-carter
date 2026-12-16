@@ -1,0 +1,33 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "greeting_capabilities",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Hello, what can you help me with?"}]
+      }
+    },
+    {
+      "eval_case_id": "auto_approve_meals_under_100",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "{\"expense_id\": \"EXP-EVAL-1\", \"amount\": 45.50, \"submitter\": \"emp-01\", \"category\": \"meals\", \"description\": \"Client lunch\", \"date\": \"2026-12-16\"}"
+          }
+        ]
+      }
+    },
+    {
+      "eval_case_id": "batch_claims_under_100",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Submit two standard expenses: $28.00 taxi ride and $54.00 meals lunch"
+          }
+        ]
+      }
+    }
+  ]
+}
